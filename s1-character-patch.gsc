@@ -7,14 +7,14 @@ init()
 {   
     replacefunc(maps\mp\zombies\_util::givecustomcharactersdefault, ::replaced_givecustomcharactersdefault);
     replaced_givecustomcharactersdefault();
-    iPrintLn("Script passed with no error");
+    print("Script passed with no error");
+    print(self.characterindex);
 }
 
 replaced_givecustomcharactersdefault()
 {
     var_2 = maps\mp\zombies\_util::selectcharacterindextouse( 1 );
     var_3 = 1;
-    print(self.characterindex);
 
     if ( var_2 == -1 )
     {
